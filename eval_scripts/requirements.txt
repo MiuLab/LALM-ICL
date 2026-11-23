@@ -1,0 +1,10 @@
+absl-py
+langdetect
+nltk
+immutabledict
+pandas
+openpyxl
+vllm
+whisper_normalizer
+jiwer
+openai
