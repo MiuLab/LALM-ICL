@@ -1,6 +1,8 @@
 # When Demonstrations Fail: Diagnosing the Limits of In-Context Learning in Large Audio-Language Models with Progressive Cue Removal
 
-Official implementation of the paper **"When Demonstrations Fail: Diagnosing the Limits of In-Context Learning in Large Audio-Language Models with Progressive Cue Removal"**, accepted to IEEE SLT.
+[![arXiv](https://img.shields.io/badge/arXiv-2603.20433v2-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2603.20433v2)
+
+Official implementation of the paper **"When Demonstrations Fail: Diagnosing the Limits of In-Context Learning in Large Audio-Language Models with Progressive Cue Removal"**, accepted to IEEE SLT 2026.
 
 We study how well large audio-language models (LALMs) learn from in-context demonstrations by removing the cues available to the model step by step: full cues (Stage 1), no output constraints in the instruction (Stage 2), and audio-only demonstrations with no text instruction (Stage 3).
 
@@ -159,4 +161,18 @@ python collect.py -ceq --responses_root model_responses_audio_only_random_labels
 cd eval_scripts
 python summarize_acc.py --model_name <MODELNAME> --audio_task <AUDIOTASK> \
     --response_task chain-of-thought --IF_task chain-of-thought
+```
+
+## Citation
+If you find it helpful for your research, please consider to cite our paper.
+```
+@misc{piao2026demonstrationsfaildiagnosinglimits,
+      title={When Demonstrations Fail: Diagnosing the Limits of In-Context Learning in Large Audio-Language Models with Progressive Cue Removal}, 
+      author={Yen-Ting Piao and Jay Chiehen Liao and Wei-Tang Chien and Toshiki Ogimoto and Shang-Tse Chen and Yun-Nung Chen and Chun-Yi Lee and Shao-Yuan Lo},
+      year={2026},
+      eprint={2603.20433},
+      archivePrefix={arXiv},
+      primaryClass={cs.SD},
+      url={https://arxiv.org/abs/2603.20433}, 
+}
 ```
